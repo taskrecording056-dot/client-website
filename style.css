@@ -1,1 +1,120 @@
 
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #1f2937;
+  background: #f9fafb;
+}
+
+header {
+  padding: 1.5rem 8%;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+  text-decoration: none;
+  color: #111827;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #374151;
+  text-decoration: none;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 4rem 2rem;
+}
+
+section {
+  margin-bottom: 5rem;
+}
+
+.hero {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  max-width: 700px;
+  font-size: 3.5rem;
+  line-height: 1.1;
+}
+
+.eyebrow {
+  color: #6366f1;
+  font-weight: 700;
+}
+
+.button,
+button {
+  display: inline-block;
+  width: fit-content;
+  padding: 0.75rem 1.25rem;
+  border: 0;
+  border-radius: 6px;
+  background: #6366f1;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.project-card {
+  margin-bottom: 1rem;
+  padding: 1.5rem;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+form {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+input,
+textarea {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font: inherit;
+}
+
+textarea {
+  min-height: 150px;
+}
+
+#form-status {
+  min-height: 1.5rem;
+}
+
+footer {
+  padding: 2rem;
+  text-align: center;
+  background: #111827;
+  color: white;
+}

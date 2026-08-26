@@ -118,3 +118,21 @@ footer {
   background: #111827;
   color: white;
 }
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+}
+
+.nav-links a:hover {
+  color: #6366f1;
+}
+
+.button:hover,
+button:hover {
+  background: #4f46e5;
+}
+

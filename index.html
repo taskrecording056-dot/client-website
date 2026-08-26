@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Morgan | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <a href="#" class="logo">Alex Morgan</a>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Frontend Developer</p>
+      <h1>Building simple digital experiences.</h1>
+      <p>
+        I design and build accessible, responsive websites
+        and applications.
+      </p>
+      <a href="#projects" class="button">View my work</a>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I'm a frontend developer who enjoys turning ideas into
+        useful and intuitive web experiences.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+
+      <article class="project-card">
+        <h3>Task Manager</h3>
+        <p>A lightweight task management application.</p>
+        <a href="#">View project</a>
+      </article>
+
+      <article class="project-card">
+        <h3>Weather Dashboard</h3>
+        <p>A responsive dashboard for exploring weather data.</p>
+        <a href="#">View project</a>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Get in Touch</h2>
+
+      <form id="contact-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message"></textarea>
+
+        <button type="submit">Send Message</button>
+
+        <p id="form-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Alex Morgan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
